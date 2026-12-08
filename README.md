@@ -8,6 +8,7 @@ Embedded Systems · IoT · Linux · Security & Privacy Tooling
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-apobenn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/apobenn/)
 [![Email](https://img.shields.io/badge/Email-apobenn%40proton.me-6D4AFF?style=flat-square&logo=protonmail&logoColor=white)](mailto:apobenn@proton.me)
 [![Apollon Linux](https://img.shields.io/badge/Apollon_Linux-Website-D4A017?style=flat-square&logo=linux&logoColor=white)](https://apoben.github.io/Apollon-Linux/)
+[![LodOS](https://img.shields.io/badge/LodOS-Website-3DDC84?style=flat-square&logo=android&logoColor=white)](https://apoben.github.io/LodOS/)
 
 </div>
 
@@ -30,6 +31,7 @@ ESP32-S3 based IoT smart lighting system: firmware in C/C++, MQTT broker setup, 
 
 | Project | Description | Stack |
 | :-- | :-- | :-- |
+| [**LodOS**](https://github.com/ApoBen/LodOS) ([website](https://apoben.github.io/LodOS/)) | Rootless Linux desktop for Android: Debian 13, Windows and Steam games, GPU acceleration, all in one app | Kotlin · Rust · Wine · Vulkan |
 | [**STM32 Oscilloscope**](https://github.com/ApoBen/stm32-oscilloscope) | Oscilloscope and logic analyzer with real-time ADC sampling over DMA, FFT, triggering, UART decoding and a waveform generator | STM32 · C · Python · PyQt5 · PlatformIO |
 | [**Apollon Linux**](https://github.com/ApoBen/Apollon-Linux) ([website](https://apoben.github.io/Apollon-Linux/)) | Hardened Debian 13 based distribution: kernel hardening, AppArmor, Firejail sandboxing, LUKS2 full-disk encryption | Debian · AppArmor · GPLv3 |
 | [**NetVizör**](https://github.com/ApoBen/netvizor) | Real-time network traffic monitor and lightweight IDS with a web dashboard | Python · FastAPI · WebSocket |
